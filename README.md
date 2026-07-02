@@ -87,9 +87,9 @@
 
   ![](https://github-readme-stats.vercel.app/api?username=itsarts1&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
   
-  [![GitHub Streak](https://streak-stats.demolab.com/?user=itsarts1)](https://git.io/streak-stats)<br/>
+  [![GitHub Streak](https://streak-stats.demolab.com/?user=itsarts1&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)<br/>
 
-  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=itsarts1)](https://github.com/stats-organization/github-stats-extended)<br/>
+  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=itsarts1&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)](https://github.com/stats-organization/github-stats-extended)<br/>
   
   
   <a href="https://wakatime.com/@Arts">

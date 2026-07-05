@@ -91,11 +91,7 @@
 
   [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=itsarts1&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)](https://github.com/stats-organization/github-stats-extended)<br/>
   
-  
-  <a href="https://wakatime.com/@Arts">
-    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Arts&layout=compact&custom_title=Weekly%20Development%20Breakdown&hide_border=false&icon_color=fff&bg_color=1A1B27&title_color=70A5FD&text_color=38BDAE" />
-  </a>
-
+  ![](https://ziit.on-nocom.net/api/public/badge/cmqefwb806z6801r1dakov6ba?style=flat&theme=tokyonight)<br/>
 
 
 ### ✍️ Random Dev Quote

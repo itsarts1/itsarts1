@@ -1,9 +1,6 @@
 
 <div align="center">
 
-# 📊 GitHub Stats:
-
-
   ![](https://github-readme-stats.vercel.app/api?username=itsarts1&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
   
   [![GitHub Streak](https://streak-stats.demolab.com/?user=itsarts1&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)<br/>
@@ -17,8 +14,6 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=itsarts1&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 </div>
 
